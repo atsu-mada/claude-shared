@@ -10,7 +10,7 @@
 
 ## ステップ 1：置き場所
 
-1. このフォルダ（リポジトリ）を `~/claude-shared` に置く（既にそこにあれば何もしない）。別の場所に置く場合は、以下のパスを読み替える。
+1. `~/claude-shared` がなければ、`git clone https://github.com/atsu-mada/claude-shared ~/claude-shared` で取ってくる（既にあれば `git -C ~/claude-shared pull`）。別の場所に置く場合は、以下のパスを読み替える。
 2. `python3 --version` が 3.11 以上か確かめる。未満なら利用者に伝えて止まる。
 
 ## ステップ 2：作業状況の帯

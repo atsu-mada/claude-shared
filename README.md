@@ -9,9 +9,9 @@ Claude Code（Claude デスクトップアプリの Code タブ）で使って�
 
 ## 入れ方
 
-自分で設定ファイルを触る必要はありません。Claude Code で新しいセッションを始めてこのフォルダを選び、次の1文を送ってください。
+自分で設定ファイルを触る必要はありません。Claude Code で新しいセッションを始め、次の1文を送ってください。
 
-> INSTALL.md を読んで、書いてある順に、私と一緒に入れて。
+> https://github.com/atsu-mada/claude-shared を ~/claude-shared に取ってきて、INSTALL.md のとおりに私と一緒に入れて。
 
 ## 注意
 
