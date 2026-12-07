@@ -1,0 +1,6 @@
+{
+  "name": "shared-mods",
+  "description": "Claude Code mods shared for friends.",
+  "owner": { "name": "shared" },
+  "plugins": [{ "name": "work-status-band", "source": "./work-status-band" }]
+}

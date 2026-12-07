@@ -1,0 +1,6 @@
+{
+  "name": "work-status-band",
+  "version": "0.29.0",
+  "description": "A collapsible band above the prompt: the branch; the weekly limit as the remaining share with its margin in percent of the week, plus CPU and memory use (the machine's and this session's process tree); and the session's spend: Claude's API-equivalent price for the parent and the subagents, generation APIs (Magnific credits, ElevenLabs prices) read from the transcript files, and subscription estimates from a rate table. The details list the model, workflows, subagents, and every item.",
+  "types": "./types/index.d.ts"
+}
